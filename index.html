@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manav Chhajer — Portfolio</title>
+<style>
+  body{margin:0;background:#0d1117;color:#e6edf3;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;animation:fade 1s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  a{color:#58d6a4}
+  header,section,footer{max-width:760px;margin:0 auto;padding:40px 20px}
+  header{padding-top:70px}
+  h1{font-size:2.6rem;margin:0 0 6px}
+  h2{border-bottom:1px solid #30363d;padding-bottom:8px;margin-top:0}
+  .sub{color:#8b949e;font-size:1.1rem}
+  nav a{margin-right:16px}
+  .box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:18px 22px}
+  .good{color:#58d6a4;font-weight:600}
+  footer{color:#8b949e;font-size:.85rem;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Manav Chhajer</h1>
+  <p class="sub">Student · Competitive programmer · Quant finance enthusiast</p>
+  <p>I enjoy solving problems with code, from contest algorithms to financial models. I recently taught myself JavaScript to build and defend an AI project.</p>
+  <p><a href="resume.pdf" target="_blank" rel="noopener" style="display:inline-block;background:#58d6a4;color:#0d1117;padding:8px 18px;border-radius:6px;font-weight:600;text-decoration:none">View Resume (PDF)</a></p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#competitions">Competitions</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="box">
+    <p>Hi, I'm Manav Chhajer, a first-year student at Newton School of Technology. I like solving problems with code and learning new things fast. I compete in programming contests, explore how financial markets can be modelled with data, and I recently taught myself JavaScript to complete my SnAI project.</p>
+    <p>I'm looking for opportunities to learn, build projects, and grow as a developer.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills &amp; Interests</h2>
+  <div class="box">
+    <h3>Skills</h3>
+    <ul>
+      <li>Languages: C++, Python, JavaScript</li>
+      <li>Computer science: data structures, algorithms, problem solving</li>
+      <li>Data: pandas, NumPy, backtesting basics</li>
+      <li>Tools: Git, GitHub, VS Code</li>
+    </ul>
+    <h3>Interests</h3>
+    <ul>
+      <li>Competitive programming</li>
+      <li>Quantitative finance and markets</li>
+      <li>Artificial intelligence</li>
+      <li>Learning new languages and tools</li>
+    </ul>
+  </div>
+</section>
+
+<section id="competitions">
+  <h2>Competitions</h2>
+  <div class="box">
+    <h3>ICPC Prelims</h3>
+    <p>My first ICPC preliminary round: unseen problems, a time limit, and real pressure.</p>
+    <ul>
+      <li>Rank: <span class="good">2001</span></li>
+      <li>Problems solved: <span class="good">3 out of 10</span></li>
+      <li>Practised: graphs, dynamic programming, greedy, binary search</li>
+      <li>Next goal: solve more problems each contest</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="box">
+    <h3>Quant Finance: Research Consultant, WorldQuant BRAIN</h3>
+    <p>Worked as a research consultant on WorldQuant BRAIN, turning market ideas into testable alpha signals and checking honestly whether they hold up.</p>
+    <ul>
+      <li>Role: Research Consultant, WorldQuant BRAIN</li>
+      <li>Built alpha expressions from market data and tested them with simulations</li>
+      <li>Evaluated signals on performance and risk metrics such as Sharpe ratio, turnover, and drawdown</li>
+      <li>Learned to avoid overfitting and to improve ideas step by step</li>    </ul>
+  </div>
+
+  <div class="box" style="margin-top:18px">
+    <h3>SnAI Project</h3>
+    <p><a href="https://github.com/nst-org/Chalarangelo-30-seconds-of-code" target="_blank" rel="noopener">Chalarangelo / 30-seconds-of-code</a></p>
+    <p>I started with no JavaScript. By studying this collection of short JavaScript snippets, I learned the language, then answered and debugged code live during evaluation.</p>
+    <ul>
+      <li>Learned JavaScript from scratch</li>
+      <li>Read, explained, and fixed unfamiliar code on the spot</li>
+    </ul>
+  </div>
+
+  <div class="box" style="margin-top:18px">
+    <h3><a href="https://github.com/ManavChhajer/SIH-2026-GourpIdentityUnkown" target="_blank" rel="noopener">Intelligent Land Record Digitization (Smart India Hackathon 2026)</a></h3>
+    <p>Built with my team for SIH 2026 (PS-26018): a web app where users upload scanned land records, the system extracts fields with confidence scores, and government staff review the results.</p>
+    <ul>
+      <li>Upload, processing, and results flow with colour-coded confidence for each extracted field</li>
+      <li>Government employee portal to review, approve, or hand-draw a parcel boundary on a canvas</li>
+      <li>Uploader accounts with a "My Documents" page to track the status of each record</li>
+      <li>Records stored in SQLite; backend covered by automated tests</li>
+      <li>Demo uses simulated OCR output to show the full workflow</li>
+    </ul>
+    <p style="color:#8b949e;font-size:.9rem">Tech: Next.js, TypeScript, Tailwind CSS, FastAPI (Python), SQLite</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="box">
+    <p>Want to work together or just say hi? Reach out:</p>
+    <ul>
+      <li>Email: <a href="mailto:manavchhajer25@gmail.com">manavchhajer25@gmail.com</a></li>
+      <li>GitHub: <a href="https://github.com/ManavChhajer" target="_blank" rel="noopener">github.com/ManavChhajer</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/manav-chhajer-63665542b/" target="_blank" rel="noopener">linkedin.com/in/manav-chhajer-63665542b</a></li>
+      <li>Resume: <a href="resume.pdf" download="Manav_Chhajer_Resume.pdf">Download PDF</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>© 2026 Manav Chhajer</footer>
+
+</body>
+</html>
